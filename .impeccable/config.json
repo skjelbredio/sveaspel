@@ -11,6 +11,15 @@
         ],
         "createdAt": "2026-12-18T11:29:02.901Z",
         "reason": "false positives: hook scans HTML statically; all flagged containers (.compare/.calc via .section-pad, .compare-col, .calc-result, .faq-head, .cta-band) have real padding in styles.css, verified in taste-skill inspector screenshots at 1440/768/390"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "casino-utan-spelpaus.html"
+        ],
+        "createdAt": "2026-12-18T11:34:06.680Z",
+        "reason": "same false positive as index.html: hook can't see external styles.css; .section-pad/.compare-col/.faq-head/.cta-band all have 28-160px padding, verified in taste-skill inspector screenshots (0 FAIL at 1440/768/390)"
       }
     ]
   }
