@@ -620,8 +620,7 @@ table.compare-table {
   .compare-col.sv { border-right: none; border-bottom: 1px solid var(--line); }
   .stats-grid { grid-template-columns: 1fr; }
   .stats-head { position: static; }
-  .stat-row { grid-template-columns: 1fr; gap: 4px; }
-  .stat-fig { text-align: left; font-size: 13vw; }
+  .stat-fig { text-align: left; }
   .calc-grid { grid-template-columns: 1fr; }
   .calc-controls { border-right: none; border-bottom: 1px solid var(--line); }
   .guide-deck { grid-template-columns: 1fr; }
@@ -653,4 +652,47 @@ table.compare-table {
     overflow-wrap: anywhere;
     hyphens: auto;
   }
+}
+
+/* ---------- declaration steps ---------- */
+.decl-steps {
+  counter-reset: step;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+.decl-steps li {
+  counter-increment: step;
+  position: relative;
+  display: block;
+  padding: 26px clamp(16px, 2vw, 28px) 26px 86px;
+  font-size: 16.5px;
+  line-height: 1.55;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
+.decl-steps li:nth-child(-n+2) { border-top: none; }
+.decl-steps li:nth-child(odd) { border-right: 1px solid var(--line); }
+.decl-steps li strong { color: var(--ink); }
+.decl-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: clamp(16px, 2vw, 28px);
+  top: 22px;
+  font-weight: 800;
+  font-size: 28px;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+@media (max-width: 640px) {
+  .decl-steps { grid-template-columns: 1fr; }
+  .decl-steps li { padding-left: 58px; }
+  .decl-steps li:nth-child(odd) { border-right: none; }
+  .decl-steps li:nth-child(2) { border-top: 1px solid var(--line); }
+  .decl-steps li::before { font-size: 22px; top: 24px; }
 }
