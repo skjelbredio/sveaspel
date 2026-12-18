@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-18T11:29:02.901Z",
+        "reason": "false positives: hook scans HTML statically; all flagged containers (.compare/.calc via .section-pad, .compare-col, .calc-result, .faq-head, .cta-band) have real padding in styles.css, verified in taste-skill inspector screenshots at 1440/768/390"
+      }
+    ]
+  }
+}
