@@ -1,4 +1,11 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/go/basta-casinon", "destination": "https://www.gfar.net/play/best/", "permanent": false },
+    { "source": "/go/betting", "destination": "https://www.gfar.net/play/betting/", "permanent": false },
+    { "source": "/go/nya-casinon", "destination": "https://www.gfar.net/play/new/", "permanent": false },
+    { "source": "/go/bonusar", "destination": "https://www.gfar.net/play/bonus/", "permanent": false },
+    { "source": "/go/eu-casinon", "destination": "https://www.gfar.net/play/eu/", "permanent": false }
+  ]
 }
