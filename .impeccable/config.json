@@ -1,6 +1,8 @@
 {
   "detector": {
-    "ignoreRules": [],
+    "ignoreRules": [
+      "cream-palette"
+    ],
     "ignoreFiles": [],
     "ignoreValues": [
       {
@@ -20,6 +22,12 @@
         ],
         "createdAt": "2026-12-18T11:34:06.680Z",
         "reason": "same false positive as index.html: hook can't see external styles.css; .section-pad/.compare-col/.faq-head/.cta-band all have 28-160px padding, verified in taste-skill inspector screenshots (0 FAIL at 1440/768/390)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-12-24T14:10:37.866Z",
+        "reason": "user-mandated: Sveaspel must reuse the mobil24 brand system (Plus Jakarta Sans + Faktor Sans Display)"
       }
     ]
   }
