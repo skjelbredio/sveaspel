@@ -683,3 +683,20 @@ table.compare-table {
     hyphens: auto;
   }
 }
+
+/* ---------- om sveaspel ---------- */
+.om-sveaspel { border-top: 1px solid var(--ink); }
+.om-sveaspel h2 { margin-bottom: 28px; }
+.om-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) 1fr;
+  gap: clamp(24px, 4vw, 64px);
+  border: 1px solid var(--ink);
+  background: #fff;
+  padding: clamp(22px, 3vw, 32px);
+}
+.om-lead { font-size: var(--step-lead); font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; }
+.om-points { display: grid; gap: 14px; }
+.om-points p { font-size: 15px; font-weight: 450; line-height: 1.6; color: var(--muted); }
+.om-points strong { color: var(--ink); font-weight: 650; }
+@media (max-width: 820px) { .om-grid { grid-template-columns: 1fr; } }
