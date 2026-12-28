@@ -32,7 +32,8 @@
   --soft: #6b6b73;
   --line: #e5e7eb;
   --accent: #ff493b;
-  --accent-hover: #e8392c;
+  --accent-text: #d93025;
+  --accent-hover: #c92a1e;
   --dark: #030712;
   --dark-hover: #1f2937;
   --yes: #0d7a4d;
@@ -65,7 +66,7 @@ body {
 
 img { display: block; max-width: 100%; }
 a { color: var(--ink); }
-a:hover { color: var(--accent); }
+a:hover { color: var(--accent-text); }
 ::selection { background: var(--accent); color: #fff; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 
@@ -110,7 +111,7 @@ h1, h2, h3 {
   color: var(--ink);
   text-decoration: none;
 }
-.wordmark span { color: var(--accent); }
+.wordmark span { color: var(--accent-text); }
 .nav-tab { display: flex; align-items: center; gap: 4px; }
 .nav-tab a {
   font-weight: 500;
@@ -200,7 +201,7 @@ h1, h2, h3 {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: var(--accent);
+  background: var(--accent-text);
   color: #fff;
   font-size: 16px;
   font-weight: 500;
@@ -297,7 +298,7 @@ section { position: relative; }
   white-space: nowrap;
   transition: background .15s ease, transform .12s ease;
 }
-.offer-row:hover .offer-cta { background: var(--accent); }
+.offer-row:hover .offer-cta { background: var(--accent-text); }
 .offer-row:active .offer-cta { transform: scale(.96); }
 .offer-note { margin-top: 22px; font-size: 14px; color: var(--muted); max-width: 72ch; line-height: 1.6; }
 
@@ -318,7 +319,7 @@ section { position: relative; }
 .compare-col h3 { font-size: clamp(20px, 2vw, 25px); font-weight: 500; margin-bottom: 4px; }
 .compare-col.sv h3 span, .compare-col.off h3 span { background: none; padding: 0; border-radius: 0; }
 .compare-col.sv h3 { color: var(--ink); }
-.compare-col.off h3 { color: var(--accent); }
+.compare-col.off h3 { color: var(--accent-text); }
 .compare-col .col-sub {
   font-family: var(--mono);
   font-size: 13px;
@@ -499,7 +500,7 @@ table.compare-table {
 .guide-card:hover { border-color: var(--ink); background: #fff; color: var(--ink); }
 .guide-card h3 { font-size: clamp(18px, 1.8vw, 22px); font-weight: 500; line-height: 1.2; margin-bottom: 12px; }
 .guide-card p { font-size: 15px; line-height: 1.6; flex: 1; color: var(--muted); }
-.guide-card .go { font-weight: 500; font-size: 15px; margin-top: 22px; color: var(--accent); }
+.guide-card .go { font-weight: 500; font-size: 15px; margin-top: 22px; color: var(--accent-text); }
 
 /* ---------- FAQ ---------- */
 .faq-head {
@@ -596,7 +597,7 @@ table.compare-table {
   letter-spacing: -0.01em;
 }
 .cta-band .statement a {
-  color: var(--accent);
+  color: var(--accent-text);
   background: none;
   border-radius: 0;
   padding: 0;
@@ -643,7 +644,7 @@ table.compare-table {
 }
 .footer-mark svg { width: 100%; height: auto; display: block; }
 .footer-mark svg text { fill: #ffffff; }
-.footer-legal { font-size: 13px; color: #6b7280; margin-top: 20px; line-height: 1.6; }
+.footer-legal { font-size: 13px; color: #9ca3af; margin-top: 20px; line-height: 1.6; }
 .footer-legal a { color: #9ca3af; }
 .rg-strip {
   display: flex;
@@ -655,7 +656,7 @@ table.compare-table {
   color: #9ca3af;
 }
 .age-badge {
-  background: var(--accent);
+  background: var(--accent-text);
   color: #fff;
   font-weight: 600;
   padding: 6px 12px;
