@@ -28,6 +28,33 @@
         "value": "plus jakarta sans",
         "createdAt": "2026-12-24T14:10:37.866Z",
         "reason": "user-mandated: Sveaspel must reuse the mobil24 brand system (Plus Jakarta Sans + Faktor Sans Display)"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-28T15:26:39.520Z",
+        "reason": "false positive: hook scans HTML statically without external styles.css; full in-browser WCAG sweep after the monochrome restyle measured every text node at 1440px = 0 failures (body #000/#555 on #fff/#F1F1F1 are 6.6-21:1)"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-28T15:26:39.533Z",
+        "reason": "sanctioned: uppercase .eyebrow labels are a core element of the user-mandated prediction-markets-com design system (its globals.css defines .eyebrow), and the label carries required compliance info (18+ / oberoende disclosure)"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "casino-utan-spelpaus.html"
+        ],
+        "createdAt": "2026-12-28T15:26:39.544Z",
+        "reason": "sanctioned: same prediction-markets-com eyebrow pattern + 18+ compliance label as index.html"
       }
     ]
   }
