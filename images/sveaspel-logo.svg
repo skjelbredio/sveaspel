@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="34" viewBox="0 0 150 34">
+  <circle cx="16" cy="17" r="12" fill="#6d44f4"/>
+  <circle cx="16" cy="17" r="12" fill="none" stroke="#a594fd" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="34" y="23" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="-0.4" fill="#ffffff">Svea<tspan fill="#a594fd">spel</tspan></text>
+</svg>
