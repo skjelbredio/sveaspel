@@ -114,10 +114,6 @@ figure {
 .h1 {
   color: #fff;
   letter-spacing: -4.5px;
-  -webkit-text-fill-color: transparent;
-  background-image: linear-gradient(to top, #5d68b3, #dae2ff 50%, #fff);
-  -webkit-background-clip: text;
-  background-clip: text;
   padding-left: 10px;
   padding-right: 10px;
   font-size: 70px;
