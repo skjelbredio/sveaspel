@@ -787,6 +787,13 @@ figure {
   color: var(--background);
 }
 
+.rich-text .split-wrapper h3,
+.split-wrapper h3 {
+  color: var(--background);
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
 .check-item {
   padding-top: 8px;
   padding-bottom: 8px;
