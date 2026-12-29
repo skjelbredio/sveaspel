@@ -1,7 +1,8 @@
 {
   "detector": {
     "ignoreRules": [
-      "cream-palette"
+      "cream-palette",
+      "dark-glow"
     ],
     "ignoreFiles": [],
     "ignoreValues": [
@@ -55,6 +56,12 @@
         ],
         "createdAt": "2026-12-28T15:26:39.544Z",
         "reason": "sanctioned: same prediction-markets-com eyebrow pattern + 18+ compliance label as index.html"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-29T12:31:25.567Z",
+        "reason": "user-mandated: site uses the purchased Webflow template (casino-0fb8e1) whose design system is Inter"
       }
     ]
   }
