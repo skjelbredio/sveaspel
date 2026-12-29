@@ -763,6 +763,14 @@ figure {
   font-weight: 400;
 }
 
+.sources-title {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
 .flex-horizontal {
   grid-column-gap: 10px;
   grid-row-gap: 10px;
