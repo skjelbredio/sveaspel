@@ -310,8 +310,10 @@ h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 780; letter-spacing: -0.025
   border: 1px solid var(--line);
   border-radius: var(--r-card);
 }
-.compare-col.sv { border-top: 4px solid var(--ink); }
-.compare-col.off { border-top: 4px solid var(--green); }
+.compare-col { position: relative; overflow: hidden; }
+.compare-col::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+.compare-col.sv::before { background: var(--ink); }
+.compare-col.off::before { background: var(--green); }
 .compare-col h3 { font-size: clamp(19px, 2vw, 23px); font-weight: 780; margin-bottom: 4px; }
 .compare-col .col-sub { font-size: 13px; font-weight: 600; margin-bottom: 20px; color: var(--muted); }
 .compare-col dl { display: grid; gap: 0; }
@@ -460,8 +462,10 @@ table.compare-table { width: 100%; border-collapse: collapse; font-size: 15px; }
 /* ---------- payments ---------- */
 .pay-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 34px; }
 .pay-col { background: #fff; border: 1px solid var(--line); border-radius: var(--r-card); padding: clamp(22px, 3vw, 30px); }
-.pay-col.fail { border-top: 4px solid var(--no); }
-.pay-col.ok { border-top: 4px solid var(--green); }
+.pay-col { position: relative; overflow: hidden; }
+.pay-col.fail::before, .pay-col.ok::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+.pay-col.fail::before { background: var(--no); }
+.pay-col.ok::before { background: var(--green); }
 .pay-col h3 { font-size: clamp(18px, 2vw, 22px); font-weight: 780; margin-bottom: 4px; }
 .pay-col .col-sub { font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 20px; }
 .pay-col dt { font-weight: 740; font-size: 15.5px; padding-top: 13px; border-top: 1px solid var(--line); }
